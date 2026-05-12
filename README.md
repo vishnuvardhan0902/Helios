@@ -1,6 +1,6 @@
-# Helios
+# ChemGraphy
 
-Helios is a chemistry AI workspace that combines molecular analysis utilities, retrieval pipelines, and chat-style interfaces for research workflows.
+ChemGraphy is a chemistry AI workspace that combines molecular analysis utilities, retrieval pipelines, and chat-style interfaces for research workflows.
 
 ## What this repository includes
 
